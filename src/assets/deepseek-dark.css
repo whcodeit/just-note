@@ -1,0 +1,56 @@
+/* 精确匹配 hat.deepseek.com/a 的深色高亮主题 */
+.hljs {
+  background: #111 !important;         /* 更深的近黑色背景 */
+  color: #f0f0f0 !important;          /* 更亮的浅灰色默认代码 */
+  display: block;
+  overflow-x: auto;
+  padding: 1.2em;
+  border-radius: 8px;
+  line-height: 1.5;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+}
+
+/* 关键语法元素 - 提高饱和度与明度 */
+.hljs-keyword,
+.hljs-selector-tag {
+  color: #569cd6 !important; /* 鲜亮的蓝色 */
+  font-weight: bold;
+}
+
+.hljs-string,
+.hljs-attribute {
+  color: #ce9178 !important; /* 更醒目的橙红色 */
+}
+
+.hljs-function .hljs-title,
+.hljs-title.function_ {
+  color: #dcdcaa !important; /* 明亮的浅黄色 */
+}
+
+.hljs-comment {
+  color: #6a9955 !important; /* 保持清晰的绿色 */
+  font-style: italic;
+}
+
+.hljs-number {
+  color: #b5cea8 !important; /* 更亮的浅绿色 */
+}
+
+/* 其他重要语法元素 */
+.hljs-built_in,
+.hljs-type {
+  color: #4ec9b0 !important; /* 明亮的青色 */
+}
+
+.hljs-params {
+  color: #9cdcfe !important; /* 非常亮的蓝色 */
+}
+
+.hljs-meta {
+  color: #808080 !important;
+}
+
+/* 确保包裹 <code> 的 <pre> 标签背景透明 */
+pre .hljs {
+  background: inherit !important;
+}
